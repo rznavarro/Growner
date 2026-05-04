@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@keyframes spotlight {
+  0% {
+    opacity: 0;
+    transform: translate(-72%, -62%) scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -40%) scale(1);
+  }
+}
+
+@theme {
+  --animate-spotlight: spotlight 2s ease 0.75s 1 forwards;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-growner-green: #1B4332;
+  --color-growner-cream: #F9F6F1;
+  --color-growner-gold: #C9A84C;
+  --color-growner-dark: #0D2119;
+  --color-growner-footer: #0A1A14;
+  
+  --shadow-subtle: 0 2px 15px rgba(27, 67, 50, 0.08);
+}
+
+@layer base {
+  body {
+    @apply bg-growner-cream text-slate-800 font-sans antialiased;
+  }
+}
+
+.markdown-body h1 { @apply text-4xl font-bold mb-4; }
+.markdown-body h2 { @apply text-3xl font-semibold mb-3; }
+.markdown-body p { @apply mb-4 leading-relaxed; }
